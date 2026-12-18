@@ -1,0 +1,4 @@
+:HL["/InsureIQ-Demo/_next/static/css/2cc78e90c2f10e48.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"simulator","h":96,"c":"$Q2"}]]
+0:{"b":"n4_WKUHgxegzhupdmG6tm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
